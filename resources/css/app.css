@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Claymorphism Cards */
+  .clay-card {
+    background: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 1.5rem;
+    box-shadow: 
+      10px 10px 25px rgba(220, 180, 160, 0.18),
+      -10px -10px 25px rgba(255, 255, 255, 0.9),
+      inset 3px 3px 6px rgba(255, 255, 255, 0.9),
+      inset -3px -3px 6px rgba(0, 0, 0, 0.03);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .clay-card-warm {
+    background: linear-gradient(135deg, #FFF9F2 0%, #FFF3E4 100%);
+    border: 2px solid rgba(255, 245, 235, 0.9);
+    border-radius: 1.5rem;
+    box-shadow: 
+      12px 12px 28px rgba(230, 160, 130, 0.2),
+      -12px -12px 28px rgba(255, 255, 255, 0.95),
+      inset 4px 4px 8px rgba(255, 255, 255, 0.85),
+      inset -4px -4px 8px rgba(240, 180, 150, 0.12);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .clay-card-coral {
+    background: linear-gradient(135deg, #FFF0F0 0%, #FFE4E4 100%);
+    border: 2px solid rgba(255, 235, 235, 0.9);
+    border-radius: 1.5rem;
+    box-shadow: 
+      12px 12px 28px rgba(240, 140, 140, 0.22),
+      -12px -12px 28px rgba(255, 255, 255, 0.95),
+      inset 4px 4px 8px rgba(255, 255, 255, 0.85),
+      inset -4px -4px 8px rgba(230, 150, 150, 0.15);
+  }
+
+  .clay-card-amber {
+    background: linear-gradient(135deg, #FFFAEE 0%, #FFF0CE 100%);
+    border: 2px solid rgba(255, 250, 235, 0.9);
+    border-radius: 1.5rem;
+    box-shadow: 
+      12px 12px 28px rgba(230, 180, 110, 0.25),
+      -12px -12px 28px rgba(255, 255, 255, 0.95),
+      inset 4px 4px 8px rgba(255, 255, 255, 0.85),
+      inset -4px -4px 8px rgba(220, 160, 80, 0.15);
+  }
+
+  .clay-card-mint {
+    background: linear-gradient(135deg, #F0FDF4 0%, #DCFCE7 100%);
+    border: 2px solid rgba(240, 253, 244, 0.9);
+    border-radius: 1.5rem;
+    box-shadow: 
+      12px 12px 28px rgba(130, 200, 160, 0.2),
+      -12px -12px 28px rgba(255, 255, 255, 0.95),
+      inset 4px 4px 8px rgba(255, 255, 255, 0.85),
+      inset -4px -4px 8px rgba(100, 180, 130, 0.15);
+  }
+
+  .clay-card-sky {
+    background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+    border: 2px solid rgba(240, 249, 255, 0.9);
+    border-radius: 1.5rem;
+    box-shadow: 
+      12px 12px 28px rgba(140, 190, 230, 0.22),
+      -12px -12px 28px rgba(255, 255, 255, 0.95),
+      inset 4px 4px 8px rgba(255, 255, 255, 0.85),
+      inset -4px -4px 8px rgba(110, 170, 220, 0.15);
+  }
+
+  .clay-btn-orange {
+    background: linear-gradient(135deg, #FF7E5F 0%, #FEB47B 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    border-radius: 1rem;
+    box-shadow: 
+      6px 6px 16px rgba(255, 126, 95, 0.35),
+      -4px -4px 12px rgba(255, 255, 255, 0.6),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.4);
+    transition: all 0.2s ease;
+  }
+  .clay-btn-orange:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+      8px 8px 20px rgba(255, 126, 95, 0.45),
+      -4px -4px 12px rgba(255, 255, 255, 0.7);
+  }
+  .clay-btn-orange:active {
+    transform: translateY(1px);
+    box-shadow: inset 3px 3px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  .clay-btn-amber {
+    background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    border-radius: 1rem;
+    box-shadow: 
+      6px 6px 16px rgba(245, 158, 11, 0.35),
+      -4px -4px 12px rgba(255, 255, 255, 0.6),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.4);
+    transition: all 0.2s ease;
+  }
+  .clay-btn-amber:hover {
+    transform: translateY(-2px);
+  }
+
+  .clay-btn-rose {
+    background: linear-gradient(135deg, #F43F5E 0%, #FB7185 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    border-radius: 1rem;
+    box-shadow: 
+      6px 6px 16px rgba(244, 63, 94, 0.35),
+      -4px -4px 12px rgba(255, 255, 255, 0.6),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.4);
+    transition: all 0.2s ease;
+  }
+
+  .clay-btn-emerald {
+    background: linear-gradient(135deg, #10B981 0%, #34D399 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    border-radius: 1rem;
+    box-shadow: 
+      6px 6px 16px rgba(16, 185, 129, 0.35),
+      -4px -4px 12px rgba(255, 255, 255, 0.6),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.4);
+    transition: all 0.2s ease;
+  }
+
+  .clay-input {
+    background: #FFFDF9;
+    border: 2px solid #FED7AA;
+    border-radius: 1rem;
+    padding: 0.75rem 1rem;
+    box-shadow: inset 3px 3px 6px rgba(0, 0, 0, 0.05), inset -3px -3px 6px rgba(255, 255, 255, 0.8);
+    transition: all 0.2s ease;
+  }
+  .clay-input:focus {
+    outline: none;
+    border-color: #F97316;
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,0.05), 0 0 0 3px rgba(249, 115, 22, 0.2);
+  }
+
+  .clay-badge {
+    border-radius: 9999px;
+    padding: 0.25rem 0.85rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.06), inset 1px 1px 2px rgba(255,255,255,0.7);
+  }
+}
